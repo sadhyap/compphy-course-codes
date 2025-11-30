@@ -16,7 +16,7 @@ This project implements efficient Monte Carlo simulations to study phase transit
 - Metropolis algorithm for efficient sampling
 - Thermalization phase to reach equilibrium
 - Statistical averaging over multiple configurations
-- Publication-quality visualization
+
 
 ## Physics Background
 
@@ -40,8 +40,7 @@ The ferromagnetic model exhibits a phase transition at the critical temperature 
 git clone https://github.com/yourusername/computational-physics-portfolio.git
 cd computational-physics-portfolio/monte-carlo-ising
 
-# Install dependencies
-pip install -r requirements.txt
+
 ```
 
 ## Usage
@@ -72,15 +71,7 @@ This simulates antiferromagnetic interactions on a triangular lattice (6 nearest
 
 ## Code Structure
 
-```
-monte-carlo-ising/
-├── ising_model.py              # Core IsingModel class
-├── run_ferromagnetic.py        # Ferromagnetic simulation script
-├── run_antiferromagnetic.py    # Antiferromagnetic simulation script
-├── run_triangular.py           # Triangular lattice simulation
-├── README.md                   # This file
-└── requirements.txt            # Python dependencies
-```
+
 
 ## Customization
 
@@ -120,15 +111,3 @@ Expected behavior:
 - Magnetization per site: M/N²
 - All quantities are dimensionless with k_B = |J| = 1
 
-## References
-
-- Metropolis, N., et al. (1953). "Equation of State Calculations by Fast Computing Machines"
-- Onsager, L. (1944). "Crystal Statistics. I. A Two-Dimensional Model with an Order-Disorder Transition"
-
-## Author
-
-[Your Name] - Computational Physics Course Projects
-
-## License
-
-MIT License - Feel free to use this code for educational purposes.
